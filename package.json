@@ -1,0 +1,24 @@
+{
+  "name": "rxjs-top-down-teaching",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RxJS — From Top to Bottom: the Shopping Cart business workflow",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc",
+    "demo": "npm run build && node dist/src/demo.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "typescript": "5.8.3",
+    "vitest": "3.2.4"
+  }
+}
